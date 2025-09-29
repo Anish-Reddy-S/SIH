@@ -1,0 +1,5 @@
+{
+  "name": "AI Internship Advisor",
+  "description": "An AI-powered recommendation engine to help students find suitable internships based on their profile, skills, and interests, tailored for the PM Internship Scheme.",
+  "requestFramePermissions": []
+}
